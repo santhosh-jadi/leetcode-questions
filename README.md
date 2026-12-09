@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0050-powx-n) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0061-rotate-list) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0050-powx-n) |
