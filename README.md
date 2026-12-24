@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0319-bulb-switcher) |
 | [0390-elimination-game](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0390-elimination-game) |
 | [0628-maximum-product-of-three-numbers](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0633-sum-of-square-numbers) |
@@ -337,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0090-subsets-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/santhosh-jadi/leetcode-questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
